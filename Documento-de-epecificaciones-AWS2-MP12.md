@@ -46,7 +46,7 @@ Especificacions:
 
 Podemos distinguir varias views/vistas de la aplicación:
 
-**Vista home:** Visualizar el contenido de vídeos e imágenes. (Común Visitante/Usuario).
+**Vista home:** Visualizar el contenido. (Común Visitante/Usuario).
 
 **Vista albums:** Visualizar los albums. (Común Visitante/Usuario).
 
