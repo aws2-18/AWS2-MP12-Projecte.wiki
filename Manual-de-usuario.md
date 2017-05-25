@@ -14,3 +14,8 @@ El sitio web está diseñado para los siguientes navegadores:
 * Google Chrome 4 o superior.
 
 La resolución  de pantalla debe estar como mínimo en XxX
+
+# Página Principal
+
+Ingresa a la página web [www.puvik.tk](www.puvik.tk) para visualizar la página Web Puvik.
+La página de Inicio del Sitio Web ofrece a los visitantes, un menú superior, con las siguientes opciones:
