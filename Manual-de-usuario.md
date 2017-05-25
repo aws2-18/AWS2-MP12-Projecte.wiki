@@ -13,4 +13,4 @@ El manual de Usuario, tiene como finalidad dar a conocer de una manera detallada
 * Mozilla Firefox 3 o superior.
 * Google Chrome 4 o superior.
 
-## La resolución  de pantalla debe estar como mínimo en XxX
+* La resolución  de pantalla debe estar como mínimo en XxX
