@@ -85,5 +85,8 @@ Tenemos todas las opciones de un Usuario registrado
 
 ### Ver
 
+![vergaleria](https://cloud.githubusercontent.com/assets/22324369/26508067/7aeda302-4253-11e7-8bd8-43a3f1c3c994.PNG)
 
 ### Eliminar (Creador de la propia Galería)
+
+![vereliminar](https://cloud.githubusercontent.com/assets/22324369/26508090/8c54cc9c-4253-11e7-86e6-686668f8cdd3.PNG)
