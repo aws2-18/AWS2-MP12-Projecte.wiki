@@ -24,3 +24,7 @@ La página de Inicio del Sitio Web ofrece a los visitantes, un menú superior, c
 ![inicio](https://cloud.githubusercontent.com/assets/22324369/26463598/1fe53ef8-4185-11e7-905e-637f9e6192c5.png)
 
 Al clicar en esta opción, siempre vuelve a la página de bienvenida o presentación.
+
+![search](https://cloud.githubusercontent.com/assets/22324369/26506723/c43db39a-424d-11e7-8e5f-db160841ab71.png)
+
+Es un buscador de términos dentro del sitio web, al escribir alguna palabra en el campo que aparece a la izquierda, se realiza una búsqueda de dicha palabra, dentro del sitio web. (Próxima versión)
