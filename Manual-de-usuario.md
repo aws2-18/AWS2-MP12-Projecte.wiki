@@ -69,3 +69,5 @@ Tenemos todas las opciones de un Usuario registrado
 ## Editar Perfil
 ## Subir Vídeo
 ## Crear Galería
+### Ver (Usuario no logueado)
+### Eliminar (Creador de la propia Galería)
