@@ -65,9 +65,23 @@ En Iniciar sesión deberemos introducir el email que habiamos puesto en el regis
 Tenemos todas las opciones de un Usuario registrado
 
 # Perfil
+## Panel de Usuario
 
-## Editar Perfil
+![panelusu](https://cloud.githubusercontent.com/assets/22324369/26507872/95ca51e4-4252-11e7-968d-ffd819cc13a6.PNG)
+
+## Editar Usuario
+
+![editarusu](https://cloud.githubusercontent.com/assets/22324369/26507908/c6ec31d4-4252-11e7-991c-806de01392e0.PNG)
+
 ## Subir Vídeo
+
+![subirvideo](https://cloud.githubusercontent.com/assets/22324369/26507920/d69b6c80-4252-11e7-8a12-a31de1e09770.PNG)
+
 ## Crear Galería
+
+![creargaleria](https://cloud.githubusercontent.com/assets/22324369/26507931/dec5beba-4252-11e7-8cb9-7d772a42b7a0.PNG)
+
 ### Ver
+
+
 ### Eliminar (Creador de la propia Galería)
