@@ -47,4 +47,8 @@ Una una vez registrados clicando en esta opción podremos iniciar sesion al siti
 
 # Registro
 
+![registro1](https://cloud.githubusercontent.com/assets/22324369/26507050/e844aa0e-424e-11e7-896b-83b6ce47200f.png)
+
 # Iniciar sesión
+
+![iniciarsesion1](https://cloud.githubusercontent.com/assets/22324369/26507057/ef0ecd38-424e-11e7-8322-26e9318ed79e.png)
