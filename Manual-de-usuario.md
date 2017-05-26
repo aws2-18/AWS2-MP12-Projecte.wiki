@@ -28,3 +28,11 @@ Al clicar en esta opción, siempre vuelve a la página de bienvenida o presentac
 ![search](https://cloud.githubusercontent.com/assets/22324369/26506723/c43db39a-424d-11e7-8e5f-db160841ab71.png)
 
 Es un buscador de términos dentro del sitio web, al escribir alguna palabra en el campo que aparece a la izquierda, se realiza una búsqueda de dicha palabra, dentro del sitio web. (Próxima versión)
+
+![streaming](https://cloud.githubusercontent.com/assets/22324369/26506844/2fa14106-424e-11e7-86f2-0d2000e8783b.png)
+
+Al clicar en la opción de streaming, veremos todos los streaming que hay disponibles. (Próxima versión)
+
+![fotosygif](https://cloud.githubusercontent.com/assets/22324369/26506854/3a1ffab4-424e-11e7-94ce-243167292a67.png)
+
+Esta opción nos muestra un listado de galerias creadas por los usuarios.
