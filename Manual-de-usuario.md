@@ -44,3 +44,7 @@ Al clicar en esta opción podremos registrarnos al sitio web.
 ![iniciarsesion](https://cloud.githubusercontent.com/assets/22324369/26506948/8e46b8f8-424e-11e7-8878-3111b9f71bf4.png)
 
 Una una vez registrados clicando en esta opción podremos iniciar sesion al sitio web.
+
+# Registro
+
+# Iniciar sesión
