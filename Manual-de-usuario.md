@@ -56,3 +56,9 @@ En la opción de registro, el usuario debe introducir su nombre, correo electró
 ![iniciarsesion1](https://cloud.githubusercontent.com/assets/22324369/26507057/ef0ecd38-424e-11e7-8322-26e9318ed79e.png)
 
 En Iniciar sesión deberemos introducir el email que habiamos puesto en el registro y la contraseña y clicar en el boton Inicar sesión.
+
+# Menú usuario registrado
+
+![menuregistro](https://cloud.githubusercontent.com/assets/22324369/26507105/2390b512-424f-11e7-873b-89aaf1ef7729.png)
+
+Tenemos todas las opciones de un Usuario registrado
