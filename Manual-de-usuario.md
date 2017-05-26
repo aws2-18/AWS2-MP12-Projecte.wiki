@@ -19,6 +19,7 @@ La resolución  de pantalla debe estar como mínimo en XxX
 
 Ingresa a la página web [www.puvik.tk](www.puvik.tk) para visualizar la página Web Puvik.
 La página de Inicio del Sitio Web ofrece a los visitantes, un menú superior, con las siguientes opciones:
+
 ![menu](https://cloud.githubusercontent.com/assets/22324369/26463454/9f697028-4184-11e7-9ffb-966f5be07eb6.png)
 
 ![inicio](https://cloud.githubusercontent.com/assets/22324369/26463598/1fe53ef8-4185-11e7-905e-637f9e6192c5.png)
