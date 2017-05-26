@@ -63,3 +63,5 @@ En Iniciar sesión deberemos introducir el email que habiamos puesto en el regis
 ![menuregistro](https://cloud.githubusercontent.com/assets/22324369/26507105/2390b512-424f-11e7-873b-89aaf1ef7729.png)
 
 Tenemos todas las opciones de un Usuario registrado
+
+# Perfil
