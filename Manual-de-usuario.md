@@ -65,3 +65,7 @@ En Iniciar sesión deberemos introducir el email que habiamos puesto en el regis
 Tenemos todas las opciones de un Usuario registrado
 
 # Perfil
+
+## Editar Perfil
+## Subir Vídeo
+## Crear Galería
