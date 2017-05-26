@@ -36,3 +36,11 @@ Al clicar en la opción de streaming, veremos todos los streaming que hay dispon
 ![fotosygif](https://cloud.githubusercontent.com/assets/22324369/26506854/3a1ffab4-424e-11e7-94ce-243167292a67.png)
 
 Esta opción nos muestra un listado de galerias creadas por los usuarios.
+
+![iniciarsesion](https://cloud.githubusercontent.com/assets/22324369/26506948/8e46b8f8-424e-11e7-8878-3111b9f71bf4.png)
+
+Una una vez registrados clicando en esta opción podremos iniciar sesion al sitio web.
+
+![registro](https://cloud.githubusercontent.com/assets/22324369/26506984/a2f8460e-424e-11e7-89af-28787a3abab0.png)
+
+Al clicar en esta opción podremos registrarnos al sitio web.
