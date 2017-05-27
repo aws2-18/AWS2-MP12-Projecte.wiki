@@ -93,9 +93,11 @@ Tendremos que introducir el titulo del vídeo y seleccionar el vídeo, después 
 
 Para crear una Galeria, en el recuadro de la derecha introduciremos el nombre de la Galeria y haremos click en Guardar
 
+![creargaleria2](https://cloud.githubusercontent.com/assets/22324369/26523520/9c247afc-4319-11e7-92ac-3ddace9c897d.PNG)
+
 ### Ver
 
-![vergaleria](https://cloud.githubusercontent.com/assets/22324369/26508067/7aeda302-4253-11e7-8bd8-43a3f1c3c994.PNG)
+Para ver la Galería haremos click en ver
 
 ### Eliminar (Creador de la propia Galería)
 
