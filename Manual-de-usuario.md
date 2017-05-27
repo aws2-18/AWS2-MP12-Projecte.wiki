@@ -83,8 +83,8 @@ Podemos editar el nombre, email, pais , provincia, ciudad , dirección, codigo p
 
 ![subirvideo1](https://cloud.githubusercontent.com/assets/22324369/26523430/bfc9462e-4317-11e7-8ddc-1a6643a826d2.PNG)
 
-Solo tendremos que poner el titulo del vídeo y seleccionar el vídeo 
-
+Tendremos que introducir el titulo del vídeo y seleccionar el vídeo, después haremos click a subir vídeo y listo!
+ 
 ## Crear Galería
 
 ![creargaleria](https://cloud.githubusercontent.com/assets/22324369/26507931/dec5beba-4252-11e7-8cb9-7d772a42b7a0.PNG)
