@@ -110,10 +110,9 @@ Haremos click sobre el recuadro para seleccionar una imagen o varias imágenes s
 ### Eliminar
 
 Para eliminar la galería haremos click en Eliminar 
+
 ![eliminargal](https://cloud.githubusercontent.com/assets/22324369/26523566/a4cc5958-431a-11e7-9171-eb959b3c1400.PNG)
 
-
-Una vez creada la Galería podemos verla o eliminarla
 
 
 
