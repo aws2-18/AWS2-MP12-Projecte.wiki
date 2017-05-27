@@ -73,6 +73,10 @@ Tenemos todas las opciones de un Usuario registrado
 
 ![editarusu](https://cloud.githubusercontent.com/assets/22324369/26507908/c6ec31d4-4252-11e7-991c-806de01392e0.PNG)
 
+![editarusu1](https://cloud.githubusercontent.com/assets/22324369/26523413/66d991f4-4317-11e7-9f21-e7215f49cbcd.PNG)
+
+Podemos editar el nombre, email, pais , provincia, ciudad , dirección, codigo postal y nuestro avatar
+
 ## Subir Vídeo
 
 ![subirvideo](https://cloud.githubusercontent.com/assets/22324369/26507920/d69b6c80-4252-11e7-8a12-a31de1e09770.PNG)
