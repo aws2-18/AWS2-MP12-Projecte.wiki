@@ -97,8 +97,22 @@ Para crear una Galeria, en el recuadro de la derecha introduciremos el nombre de
 
 ### Ver
 
-Para ver la Galería haremos click en ver
+![vereliminar](https://cloud.githubusercontent.com/assets/22324369/26523528/cafa087e-4319-11e7-916c-abbf4b1a29b5.PNG)
 
-### Eliminar (Creador de la propia Galería)
+Para poder subir imágenes a la Galería haremos click en ver
 
-![vereliminar](https://cloud.githubusercontent.com/assets/22324369/26508090/8c54cc9c-4253-11e7-86e6-686668f8cdd3.PNG)
+![galeriaver](https://cloud.githubusercontent.com/assets/22324369/26523541/281adbaa-431a-11e7-9cc5-41b96225fc55.PNG)
+
+Haremos click sobre el recuadro para seleccionar una imagen o varias imágenes simultáneamente
+
+![vergaleria](https://cloud.githubusercontent.com/assets/22324369/26523555/60d0c126-431a-11e7-827a-4f2ebc91d158.PNG)
+
+### Eliminar
+
+![vereliminar](https://cloud.githubusercontent.com/assets/22324369/26523528/cafa087e-4319-11e7-916c-abbf4b1a29b5.PNG)
+
+Una vez creada la Galería podemos verla o eliminarla
+
+
+
+
