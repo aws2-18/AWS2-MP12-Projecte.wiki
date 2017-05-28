@@ -66,13 +66,13 @@ Si el proyecto que estas instalando tiene definida una base de datos para su fun
 
 Desde la consola (usando MySql) podrías hacer algo similar a esto
 
-_$ mysql -uroot -psecret_
+_mysql -uroot -psecret_
 
 root es tu usuario de base de datos y secret tu contraseña de MySql
 
 Con esto habrás ingresado a la consola de MySql y desde ahí creas la base de datos con:
 
-mysql> CREATE DATABASE tu_base_de_datos;
+_mysql> CREATE DATABASE tu_base_de_datos;_
 
 Finalmente estarás habilitado para ejecutar la migración desde la consola usando artisan
 
