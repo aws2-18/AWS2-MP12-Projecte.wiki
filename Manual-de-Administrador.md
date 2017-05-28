@@ -24,18 +24,22 @@ La dirección para gestionar los vídeos es: <a href="https://www.lluispf.com/ad
 
 <h5>Create</h5>
 Vamos a la opción de crear vídeo, ponemos un titulo, seleccionamos el vídeo y le damos a subir vídeo.
+
 ![createvideo](https://cloud.githubusercontent.com/assets/19407187/26532957/2b7a2ca0-4410-11e7-8003-751f6c5f87f9.PNG)
 
 <h5>Read</h5>
 Si le damos a la opción de View, podremos ver los datos de ese vídeo.
+
 ![readvideo](https://cloud.githubusercontent.com/assets/19407187/26532959/3227d89a-4410-11e7-8beb-b875f7239ec8.PNG)
 
 <h5>Update</h5>
 Si le damos a la opción Edit, podremos actualizar los datos del vídeo.
+
 ![updatevideo](https://cloud.githubusercontent.com/assets/19407187/26532960/323e9d3c-4410-11e7-822a-1f3147ebaafc.PNG)
 
 <h5>Delete</h5>
 Si le damos a delete, podremos eliminar el vídeo.
+
 ![deletevideo](https://cloud.githubusercontent.com/assets/19407187/26532961/324b7606-4410-11e7-8659-d6cd33e1e3ba.PNG)
 
 # Gestión de galerías (CRUD)
