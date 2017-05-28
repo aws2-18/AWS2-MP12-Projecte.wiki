@@ -17,7 +17,7 @@ Con esto ya podemos proceder a clonar el repositorio de la siguiente manera
 
 _$git clone https://github.com/aws2-18/AWS2-MP12-Projecte.git_
 
-## Instalando dependencias con Composer
+# Instalando dependencias con Composer
 
 Lo primero que debes hacer luego de descargar un proyecto existente a tu maquina local y después de haber configurado tu virtualhost, es instalar las dependencias del proyecto con Composer.
 
