@@ -16,13 +16,16 @@ Accedemos a la URL <a href="https://www.lluispf.com/admin/login">Inicio de sesi�
 
 # Página Principal
 Una vez completado el inicio de sesión seremos redireccionados a <a href="https://www.lluispf.com/admin">www.lluispf.com/admin</a> para visualizar el panel de Administrador.
-![adminlogin](https://cloud.githubusercontent.com/assets/19407187/26532827/f9781efa-440b-11e7-8307-27e810e6f1ba.PNG)
+![adminpanel](https://cloud.githubusercontent.com/assets/19407187/26532911/133cdb62-440e-11e7-9dd2-4aa0f6ca5275.PNG)
 
+# Gestión de vídeos
+La dirección para gestionar los vídeos es: <a href="https://www.lluispf.com/admin/videos">Clic aquí</a>
 
+# Gestión de galerías
+La dirección para gestionar las galerías es: <a href="https://www.lluispf.com/admin/galerias">Clic aquí</a>
 
-Al clicar en esta opción, siempre vuelve a la página de bienvenida o presentación.
-
-![search](https://cloud.githubusercontent.com/assets/22324369/26506723/c43db39a-424d-11e7-8e5f-db160841ab71.png)
+# Gestión de usuarios
+La dirección para gestionar los usuarios es: <a href="https://www.lluispf.com/admin/usuarios">Clic aquí</a>
 
 Es un buscador de términos dentro del sitio web, al escribir alguna palabra en el campo que aparece a la izquierda, se realiza una búsqueda de dicha palabra, dentro del sitio web. (Próxima versión)
 
