@@ -7,5 +7,6 @@ Comenzamos creando una carpeta en local
 _$ mkdir proyecto_
 
 Dentro del directorio iniciamos git
+
 _$ cd proyecto_
 _$ git init_
