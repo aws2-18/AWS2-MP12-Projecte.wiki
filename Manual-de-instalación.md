@@ -3,15 +3,15 @@
 Con este comando podemos copiar a nuestra máquina local cualquier repositorio público, **git clone** hace una copia exacta del último estado el proyecto alojado en un repositorio.
 
 Comenzamos creando una carpeta en local
-**_$ mkdir proyecto_**
+**mkdir proyecto_**
 
 Accedemos a la carpeta
-**_$ cd proyecto_**
+**cd proyecto_**
 
 Procedemos a clonar el repositorio de la siguiente manera
 
 
-**_$git clone https://github.com/aws2-18/AWS2-MP12-Projecte.git_**
+**git clone https://github.com/aws2-18/AWS2-MP12-Projecte.git_**
 
 # Instalando dependencias con Composer
 
