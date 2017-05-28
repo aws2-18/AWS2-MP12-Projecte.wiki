@@ -19,6 +19,7 @@ Una vez completado el inicio de sesión seremos redireccionados a <a href="https
 ![adminlogin](https://cloud.githubusercontent.com/assets/19407187/26532827/f9781efa-440b-11e7-8307-27e810e6f1ba.PNG)
 
 
+
 Al clicar en esta opción, siempre vuelve a la página de bienvenida o presentación.
 
 ![search](https://cloud.githubusercontent.com/assets/22324369/26506723/c43db39a-424d-11e7-8e5f-db160841ab71.png)
