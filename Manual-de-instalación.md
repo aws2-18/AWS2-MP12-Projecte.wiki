@@ -40,7 +40,7 @@ De esta forma ya tenemos el archivo de configuración de nuestro proyecto.
 Lo siguiente es editar el archivo .env y introducir la IP, el nombre, usuario y password.
 PHP
 
-_sudo nano .env_
+_$ sudo nano .env_
 
 DB_HOST=localhost
 
