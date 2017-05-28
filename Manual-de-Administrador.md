@@ -10,15 +10,14 @@ El manual de Administrador, tiene como finalidad dar a conocer de una manera det
 Accedemos a la consola de comandos Tinker y utilizamos los siguientes comandos.
 ![admin](https://cloud.githubusercontent.com/assets/19407187/26532754/4b15fc02-440a-11e7-952a-c44e41542941.PNG)
 
+# Inicio  de sesión
+Accedemos a la URL [www.lluispf.com/admin/login](www.lluispf.com/admin/login) para visualizar el inicio de sesión y introducimos las credenciales puestas en la consola de comandos Tinker.
+![adminlogin](https://cloud.githubusercontent.com/assets/19407187/26532827/f9781efa-440b-11e7-8307-27e810e6f1ba.PNG)
 
 # Página Principal
+Una vez completado el inicio de sesión seremos redireccionados a [www.lluispf.com/admin](www.lluispf.com/admin) para visualizar el panel de Administrador.
+![adminlogin](https://cloud.githubusercontent.com/assets/19407187/26532827/f9781efa-440b-11e7-8307-27e810e6f1ba.PNG)
 
-Ingresa a la página web [www.puvik.tk](www.puvik.tk) para visualizar la página Web Puvik.
-La página de Inicio del Sitio Web ofrece a los visitantes, un menú superior, con las siguientes opciones:
-
-![menu](https://cloud.githubusercontent.com/assets/22324369/26463454/9f697028-4184-11e7-9ffb-966f5be07eb6.png)
-
-![inicio](https://cloud.githubusercontent.com/assets/22324369/26463598/1fe53ef8-4185-11e7-905e-637f9e6192c5.png)
 
 Al clicar en esta opción, siempre vuelve a la página de bienvenida o presentación.
 
