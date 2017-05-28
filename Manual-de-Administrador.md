@@ -18,15 +18,20 @@ Accedemos a la URL <a href="https://www.lluispf.com/admin/login">Inicio de sesi�
 Una vez completado el inicio de sesión seremos redireccionados a <a href="https://www.lluispf.com/admin">www.lluispf.com/admin</a> para visualizar el panel de Administrador.
 ![adminpanel](https://cloud.githubusercontent.com/assets/19407187/26532911/133cdb62-440e-11e7-9dd2-4aa0f6ca5275.PNG)
 
-# Gestión de vídeos
+# Gestión de vídeos (CRUD)
 La dirección para gestionar los vídeos es: <a href="https://www.lluispf.com/admin/videos">Clic aquí</a>
 ![videos](https://cloud.githubusercontent.com/assets/19407187/26532941/67814e46-440f-11e7-98aa-39be1530010b.PNG)
+<h3>Create</h3>
+<h3>Read</h3>
+<h3>Update</h3>
+<h3>Delete</h3>
 
-# Gestión de galerías
+
+# Gestión de galerías (CRUD)
 La dirección para gestionar las galerías es: <a href="https://www.lluispf.com/admin/galerias">Clic aquí</a>
 ![galerias](https://cloud.githubusercontent.com/assets/19407187/26532944/75a8b90a-440f-11e7-9461-314875b8998d.PNG)
 
-# Gestión de usuarios
+# Gestión de usuarios (CRUD)
 La dirección para gestionar los usuarios es: <a href="https://www.lluispf.com/admin/usuarios">Clic aquí</a>
 ![usuarios](https://cloud.githubusercontent.com/assets/19407187/26532945/78924122-440f-11e7-9389-44d05ef353c9.PNG)
 
