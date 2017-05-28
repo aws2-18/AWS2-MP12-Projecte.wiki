@@ -17,7 +17,7 @@ La resolución  de pantalla debe estar como mínimo en XxX
 
 # Página Principal
 
-Ingresa a la página web [www.lluispf.com](www.lluispf.com) para visualizar la página Web Puvik.
+Ingresa a la página web <a href="https://www.lluispf.com">Pagina web</a> para visualizar la página Web Puvik.
 La página de Inicio del Sitio Web ofrece a los visitantes, un menú superior, con las siguientes opciones:
 
 ![menu](https://cloud.githubusercontent.com/assets/22324369/26463454/9f697028-4184-11e7-9ffb-966f5be07eb6.png)
