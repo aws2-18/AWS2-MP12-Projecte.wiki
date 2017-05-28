@@ -37,8 +37,7 @@ Existe un archivo llamado .env.example que es un ejemplo de como crear un el arc
 
 De esta forma ya tenemos el archivo de configuración de nuestro proyecto.
 
-Lo siguiente es editar el archivo .env y introducir la IP, el nombre, usuario y password.
-PHP
+Lo siguiente es editar el archivo .env y introducir la IP, nombre bbdd, usuario y password.
 
 **_$ sudo nano .env_**
 
