@@ -22,10 +22,13 @@ Una vez completado el inicio de sesión seremos redireccionados a <a href="https
 La dirección para gestionar los vídeos es: <a href="https://www.lluispf.com/admin/videos">Clic aquí</a>
 ![videos](https://cloud.githubusercontent.com/assets/19407187/26532941/67814e46-440f-11e7-98aa-39be1530010b.PNG)
 <h5>Create</h5>
+![createvideo](https://cloud.githubusercontent.com/assets/19407187/26532957/2b7a2ca0-4410-11e7-8003-751f6c5f87f9.PNG)
 <h5>Read</h5>
+![readvideo](https://cloud.githubusercontent.com/assets/19407187/26532959/3227d89a-4410-11e7-8beb-b875f7239ec8.PNG)
 <h5>Update</h5>
+![updatevideo](https://cloud.githubusercontent.com/assets/19407187/26532960/323e9d3c-4410-11e7-822a-1f3147ebaafc.PNG)
 <h5>Delete</h5>
-
+![deletevideo](https://cloud.githubusercontent.com/assets/19407187/26532961/324b7606-4410-11e7-8659-d6cd33e1e3ba.PNG)
 
 # Gestión de galerías (CRUD)
 La dirección para gestionar las galerías es: <a href="https://www.lluispf.com/admin/galerias">Clic aquí</a>
