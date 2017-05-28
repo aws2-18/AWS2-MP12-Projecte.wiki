@@ -6,13 +6,10 @@ Comenzamos creando una carpeta en local
 
 **_$ mkdir proyecto_**
 
-Dentro del directorio iniciamos git
-
+Accedemos a la carpeta
 **_$ cd proyecto_**
 
-**_$ git init_**
-
-Con esto ya podemos proceder a clonar el repositorio de la siguiente manera
+Procedemos a clonar el repositorio de la siguiente manera
 
 
 **_$git clone https://github.com/aws2-18/AWS2-MP12-Projecte.git_**
