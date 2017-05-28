@@ -76,7 +76,7 @@ mysql> CREATE DATABASE tu_base_de_datos;
 
 Finalmente estarás habilitado para ejecutar la migración desde la consola usando artisan
 
-_$ php artisan migrate _
+_$ php artisan migrate_
 
 Si ademas el proyecto cuenta con seeders que requieras ejecutar puedes usar el siguiente comando:
 
