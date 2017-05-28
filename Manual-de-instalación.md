@@ -43,8 +43,11 @@ PHP
 _sudo nano .env_
 
 DB_HOST=localhost
+
 DB_DATABASE=tu_base_de_datos
+
 DB_USERNAME=root
+
 DB_PASSWORD=12345
 
 
