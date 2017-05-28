@@ -21,10 +21,10 @@ Una vez completado el inicio de sesión seremos redireccionados a <a href="https
 # Gestión de vídeos (CRUD)
 La dirección para gestionar los vídeos es: <a href="https://www.lluispf.com/admin/videos">Clic aquí</a>
 ![videos](https://cloud.githubusercontent.com/assets/19407187/26532941/67814e46-440f-11e7-98aa-39be1530010b.PNG)
-<h3>Create</h3>
-<h3>Read</h3>
-<h3>Update</h3>
-<h3>Delete</h3>
+<h5>Create</h5>
+<h5>Read</h5>
+<h5>Update</h5>
+<h5>Delete</h5>
 
 
 # Gestión de galerías (CRUD)
