@@ -3,10 +3,10 @@
 Con este comando podemos copiar a nuestra máquina local cualquier repositorio público, **git clone** hace una copia exacta del último estado el proyecto alojado en un repositorio.
 
 Comenzamos creando una carpeta en local
-**mkdir proyecto_**
+**mkdir proyecto**
 
 Accedemos a la carpeta
-**cd proyecto_**
+**cd proyecto**
 
 Procedemos a clonar el repositorio de la siguiente manera
 
