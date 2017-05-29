@@ -53,6 +53,7 @@ Contamos con dos arquitecturas, una que es la del compañero de Sistemas que es 
 ![imagen1](https://cloud.githubusercontent.com/assets/19407187/26533570/e4746c5c-441a-11e7-9b71-67f23ee31915.png)
 Y la nuestra que es utilizando Amazon Web Service.
 <h2>5.  Diagrama de tablas de la base de datos </h2>
+
 ![bbdd](https://cloud.githubusercontent.com/assets/19407187/26533602/8b804296-441b-11e7-9927-4a8680447276.PNG)
 Las relaciones las hemos hecho mediante un ORM que ofrece Laravel, que es Eloquent. (ORM = Object Relational Mapping).
 belongsTo(1-1)
