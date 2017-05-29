@@ -1,21 +1,21 @@
 <h2>Índice</h2>
 <ol>
 <li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#introducci%C3%B3n">Introducción</a>
-<ul>¿Porque hemos elegido un portal multimedia?</ul></li>
-<li>Tecnología utilizada</li>
-<li>Especificaciones iniciales</li>
-<li>Arquitectura del sistema</li>
-<li>Diagrama de la base de datos</li>
-<li>Sprints
+<ul><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#porque-hemos-elegido-un-portal-multimedia">¿Porque hemos elegido un portal multimedia?</a></ul></li>
+<li>a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#2-tecnolog%C3%ADas-utilizadas">Tecnología utilizada</a></li>
+<li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#3-especificaciones-iniciales">Especificaciones iniciales</a></li>
+<li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#4-arquitectura-del-sistema">Arquitectura del sistema</a></li>
+<li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#5--diagrama-de-tablas-de-la-base-de-datos-">Diagrama de la base de datos</a></li>
+<li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#6-sprints">Sprints</a>
 <ul><li>Primer sprint</li>
 <li>Segundo sprint</li>
 <li>Tercer sprint</li>
 <li>Cuarto sprint</li></ul></li>
-<li>Lineas de futuro</li>
-<li>Indicendias</li>
-<li>Conclusión final</li>
+<li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#7-lineas-de-futuro">Lineas de futuro</a></li>
+<li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#8-incidencias">Indicendias</a></li>
+<li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#9-conclusi%C3%B3n-final">Conclusión final</a></li>
 </ol>
-<h2>Introducción</h2>
+<h2>1. Introducción</h2>
 Hemos realizado un portal multimedia en el cual el usuario puede subir vídeos, crear galerías y subir imágenes, visualizar vídeos, hacer like y dislike sobre ellos.
 El admin puede hacer CRUD sobre todo.
 <h3>¿Porque hemos elegido un portal multimedia?</h3>
