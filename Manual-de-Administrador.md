@@ -90,6 +90,9 @@ Si le damos a delete, podremos eliminar el usuario.
 
 ![deteleuser](https://cloud.githubusercontent.com/assets/19407187/26533070/e8053070-4412-11e7-9812-0313b847b3fc.PNG)
 
+# Logout
+Para cerrar sesión de Administrador, vamos arriba a la derecha y le damos a Logout.
+![logout](https://cloud.githubusercontent.com/assets/19407187/26533105/965d21aa-4413-11e7-9148-42a17a80a44d.PNG)
 
 
 
