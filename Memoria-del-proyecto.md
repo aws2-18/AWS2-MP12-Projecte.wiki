@@ -53,7 +53,9 @@ Lo que nos ha aportado realizar este proyecto sin duda ha sido mejorar mucho nue
 <a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Documento-de-epecificaciones-AWS2-MP12">Clic aquí</a>
 <h2>4. Arquitectura del sistema</h2>
 Contamos con dos arquitecturas, una que es la del compañero de Sistemas que es la siguiente:
+
 ![imagen1](https://cloud.githubusercontent.com/assets/19407187/26533570/e4746c5c-441a-11e7-9b71-67f23ee31915.png)
+
 Y la nuestra que es utilizando Amazon Web Service.
 <h2>5.  Diagrama de tablas de la base de datos </h2>
 
