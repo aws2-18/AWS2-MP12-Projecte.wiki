@@ -29,8 +29,8 @@ Lo que nos ha aportado realizar este proyecto sin duda ha sido mejorar mucho nue
 </thead>
 <tbody>
 <tr>
-<td>Requisitos</td>
-<td></td>
+<td>Requerimientos técnicos</td>
+<td>Mysql, Navegador Web, Php, AWS, Apache</td>
 </tr>
 <tr>
 <td>Lenguajes</td>
@@ -38,7 +38,7 @@ Lo que nos ha aportado realizar este proyecto sin duda ha sido mejorar mucho nue
 </tr>
 <tr>
 <td>Herramientas</td>
-<td>AWS, DropZone, Sublime Text 3, GitHub, Mailtrap, Freenom</td>
+<td>DropZone, Sublime Text 3, GitHub, Mailtrap, Freenom</td>
 </tr>
 <tr>
 <td>Framework</td>
