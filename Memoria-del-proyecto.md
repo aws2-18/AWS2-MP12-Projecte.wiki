@@ -81,14 +81,15 @@ hasMany(1-N)
 <h2>Sprints</h2>
 <ol>
 <ul><li>Primer sprint</li>
-Lluís crea el proyecto de Laravel, crea las rutas basicas, hace la view de contacto, el registro y el login.
-Victor hace el product backlog, el navbar y el footer.
+<p>Lluís crea el proyecto de Laravel, crea las rutas básicas, hace la view de contacto, el registro y el login.</p>
+<p>Victor hace el product backlog, el navbar y el footer.</p>
 <li>Segundo sprint</li>
-Lluis hace el perfil del usuario, puede editar editar su información y puede subir imagenes y videos.
+Lluís hace el perfil del usuario, puede editar editar su información y puede subir imagenes y videos(nosotros decidimos en la carpeta que se guardan y con que nombre).
+Victor investigacion de como guardar imagenes, etc.
 <li>Tercer sprint</li>
-Lluis hace el like y dislike. Imagenes y videos se muestran.
-Victor hace el diseño de la view de cada video. Hace que el usuario pueda hacer una galeria con fotos. 
+Lluis hace el like y dislike. Mostrar imagenes(las de usuario) y view que muestran todos los videos.
+Victor hace el diseño de la view de cada video. Hace que el usuario pueda hacer una galeria con fotos. Implementa Dropzone con Lightbox.
 <li>Cuarto sprint</li>
-Lluís creacion de usuario Admin, creacion de las funcionalidades CRUD del Admin, implementación del Slider. Ayuda al compañero de sistemas con la instalación de proyecto en sus maquinas virtuales, pulir Responsive de las views que hemos utilizado CSS, porque no podiamos hacer el bootstrap adaptable.
-Victor Navbar del usuario Admin, centrar informacion.
+Lluís creacion de usuario Admin, creacion de las funcionalidades CRUD del Admin, implementación del Slider. Ayuda al compañero de sistemas con la instalación de proyecto en sus maquinas virtuales, pulir Responsive de las views que hemos utilizado CSS porque no podiamos hacer el bootstrap adaptable, guia para el administrador en github, memoria del proyecto y investigación de mcamara para multilenguajes.
+Victor Navbar del usuario Admin, cambio definitivo de diseños de views, guia para un usuario normal en github, guia de instalacion, presentación en canvas, investigación para usar dropzone con videos.
 </ul></ol>
