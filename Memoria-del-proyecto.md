@@ -86,15 +86,28 @@ Las relaciones las hemos hecho mediante un ORM que ofrece Laravel, que es Eloque
 <h2>6. Sprints</h2>
 <ol>
 <ul><li>Primer sprint</li>
+
+![1](https://cloud.githubusercontent.com/assets/19407187/26535098/929993ca-442a-11e7-8a0d-903a739a6621.PNG)
+
 <p>Lluís: Crea el proyecto de Laravel, crea las rutas básicas, hace la view de contacto, el registro y el login.</p>
 <p>Victor: Hace el product backlog, el navbar y el footer.</p>
 <li>Segundo sprint</li>
+
+![2](https://cloud.githubusercontent.com/assets/19407187/26535099/92b2935c-442a-11e7-8824-9ba1b6f40e64.PNG)
+
 <p>Lluís: Hace el perfil del usuario, puede editar editar su información y puede subir imágenes y vídeos(nosotros decidimos en la carpeta que se guardan y con que nombre).</p>
 <p>Victor: Investigación de como guardar imágenes, etc.</p>
 <li>Tercer sprint</li>
+
+![3](https://cloud.githubusercontent.com/assets/19407187/26535100/92bdc48e-442a-11e7-89d7-3d8fc8952960.PNG)
+
 <p>Lluís: Hace el like y dislike. Mostrar imágenes(las de usuario) y view que muestran todos los vídeos.</p>
 <p>Victor: Hace el diseño de la view de cada vídeo. Hace que el usuario pueda hacer una galería con fotos. Implementa Dropzone con Lightbox.</p>
 <li>Cuarto sprint</li>
+
+![4](https://cloud.githubusercontent.com/assets/19407187/26535101/92be4cce-442a-11e7-866d-c9a784b12f01.PNG)
+
+
 <p>Lluís: Creación de usuario Admin, creación de las funcionalidades CRUD del Admin, implementación del Slider. Ayuda al compañero de sistemas con la instalación de proyecto en sus maquinas virtuales, pulir Responsive de las views que hemos utilizado CSS porque no podíamos hacer el bootstrap adaptable, guía para el administrador en github, memoria del proyecto y investigación de mcamara para multilenguajes.</p>
 <p>Victor: Navbar del usuario Admin, cambio definitivo de diseños de views, guía para un usuario normal en github, guía de instalación, presentación en canvas, investigación para usar dropzone con vídeos.</p>
 </ul></ol>
