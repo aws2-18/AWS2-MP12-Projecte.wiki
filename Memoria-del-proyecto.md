@@ -2,7 +2,7 @@
 <ol>
 <li>Introduccion
 <ul><li>¿Porque hemos elegido un portal multimedia?</li></ul></li>
-<li>Tecnologia utilizada</li>
+<li>Tecnología utilizada</li>
 <li>Especificaciones iniciales</li>
 <li>Arquitectura del sistema</li>
 <li>Diagrama de la base de datos</li>
@@ -13,9 +13,10 @@
 <li>Cuarto sprint</li></ul></li>
 <li>Lineas de futuro</li>
 <li>Indicendias</li>
+<li>Conclusión final</li>
 </ol>
 <h2>Introducion</h2>
-Hemos realizado un portal multimedia en el cual el usuario puede subir videos, crear galerias y subir imagenes, visualizar videos, hacer like y dislike sobre ellos.
+Hemos realizado un portal multimedia en el cual el usuario puede subir vídeos, crear galerías y subir imágenes, visualizar vídeos, hacer like y dislike sobre ellos.
 El admin puede hacer CRUD sobre todo.
 <h3>¿Porque hemos elegido un portal multimedia?</h3>
 El motivo por el cual elegimos realizar un portal multimedia fue que eramos conscientes de que se quedaba lejos de los conocimientos que teníamos en el momento de decidirlo, lo veíamos como una buena idea pero realmente "no teníamos ni idea" de como se harían muchas cosas, era una manera de obligarnos a aprender, a buscar información y de toda la que hay extraer la que nos servia, una manera de trabajar que creemos que se parece a la de una empresa profesional.
@@ -100,5 +101,5 @@ Las líneas de futuro reales es continuar con el proyecto, con la incorporación
 <h2>8. Incidencias</h2>
 Incidencias la verdad es que hemos tenido unas cuantas, ya que lo que hacíamos era nuevo para nosotros pocas cosas salían del tirón. La primera incidencia fue algo básico como el diseño, nos lo quisimos complicar mucho al principio, queríamos que tuviera un diseño muy diferente, nada de bootstrap todo picado a mano y luego vimos que por cuestión de tiempo iba a ser imposible.(Al final, hemos hecho cosas con CSS puro y otras con Bootstrap). Otra incidencia fue conseguir guardar la imagen con el nombre que queríamos en la carpeta que nosotros queríamos. (Se consiguió hacer, y lo mismo con vídeos, era algo indispensable). Otra incidencia fue implementar el dropzone, era algo de lo cual no teníamos la menor idea, mirando vídeos se consiguió, nos llevo mucho tiempo. (Se soluciono, luego se intento hacer lo mismo con vídeos pero no fue posible). También surgió alguna incidencia al hacer el Like y Dislike con Ajax, pero se soluciono bastante rápida.
 <h2>9. Conclusión final</h2>
-<p>Lluis: Pienso de que al principio del Proyecto pecamos de no tener experiencia, y perdimos mucho tiempo con el diseño de pequeñas cosas. (No digo que no sea importante cuidar los pequeños detalles en una web, al revés, creo que es algo que se tiene que tener muy encuenta, pero teníamos que hacer muchas cosas de funcionalidad que no sabiamos como empezar ni como se tendría que hacer.) A nivel de conocimientos creo que me ha servido para mucho, he aprendido mucho de Laravel, pese a que ha habido momentos de comerme bastante la cabeza, aun sabiendo lo que habría tenido por delante, si tuviera que elegir el proyecto lo volvería a elegir de nuevo. Algo que tengo seguro, es que voy a seguir desarrollando el proyecto. Por otro lado me ha gustado mucho trabajar con una persona de Sistemas, no solo por lo que he aprendido, si no porque estoy convencido que en un futuro, vamos a tener que trabajar con personas de otras disciplinas.
+<p>Lluis: Pienso de que al principio del Proyecto pecamos de no tener experiencia, y perdimos mucho tiempo con el diseño de pequeñas cosas. (No digo que no sea importante cuidar los pequeños detalles en una web, al revés, creo que es algo que se tiene que tener muy encuenta, pero teníamos que hacer muchas cosas de funcionalidad que no sabíamos como empezar ni como se tendría que hacer.) A nivel de conocimientos creo que me ha servido para mucho, he aprendido mucho de Laravel, pese a que ha habido momentos de comerme bastante la cabeza, aun sabiendo lo que habría tenido por delante, si tuviera que elegir el proyecto lo volvería a elegir de nuevo. Algo que tengo seguro, es que voy a seguir desarrollando el proyecto. Por otro lado me ha gustado mucho trabajar con una persona de Sistemas, no solo por lo que he aprendido, si no porque estoy convencido que en un futuro, vamos a tener que trabajar con personas de otras disciplinas.
 <p>Victor: Lo que se ha hecho ha sido nuevo para nosotros, me ha servido para aprender bastante y ha sido una experiencia enriquecedora, al trabajar con Sistemas hemos aprendido a trabajar en equipo y a solucionar problemas.</p>
