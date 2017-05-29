@@ -1,6 +1,6 @@
 <h2>Índice</h2>
 <ol>
-<li>Introduccion
+<li>Introducción
 <ul>[e](https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#introducion)</ul></li>
 <li>Tecnología utilizada</li>
 <li>Especificaciones iniciales</li>
@@ -15,7 +15,7 @@
 <li>Indicendias</li>
 <li>Conclusión final</li>
 </ol>
-<h2>Introducion</h2>
+<h2>Introducción</h2>
 Hemos realizado un portal multimedia en el cual el usuario puede subir vídeos, crear galerías y subir imágenes, visualizar vídeos, hacer like y dislike sobre ellos.
 El admin puede hacer CRUD sobre todo.
 <h3>¿Porque hemos elegido un portal multimedia?</h3>
