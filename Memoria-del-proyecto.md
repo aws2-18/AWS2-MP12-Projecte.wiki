@@ -78,18 +78,25 @@ hasMany(1-N)
 
 ![imagerelation](https://cloud.githubusercontent.com/assets/19407187/26533768/e3632652-441d-11e7-869f-4e661eb4c7f9.PNG)
 
-<h2>Sprints</h2>
+<h2>6. Sprints</h2>
 <ol>
 <ul><li>Primer sprint</li>
 <p>Lluís crea el proyecto de Laravel, crea las rutas básicas, hace la view de contacto, el registro y el login.</p>
 <p>Victor hace el product backlog, el navbar y el footer.</p>
 <li>Segundo sprint</li>
-Lluís hace el perfil del usuario, puede editar editar su información y puede subir imagenes y videos(nosotros decidimos en la carpeta que se guardan y con que nombre).
-Victor investigacion de como guardar imagenes, etc.
+<p>Lluís hace el perfil del usuario, puede editar editar su información y puede subir imágenes y vídeos(nosotros decidimos en la carpeta que se guardan y con que nombre).</p>
+<p>Victor investigación de como guardar imágenes, etc.</p>
 <li>Tercer sprint</li>
-Lluis hace el like y dislike. Mostrar imagenes(las de usuario) y view que muestran todos los videos.
-Victor hace el diseño de la view de cada video. Hace que el usuario pueda hacer una galeria con fotos. Implementa Dropzone con Lightbox.
+<p>Lluís hace el like y dislike. Mostrar imágenes(las de usuario) y view que muestran todos los vídeos.</p>
+<p>Victor hace el diseño de la view de cada vídeo. Hace que el usuario pueda hacer una galería con fotos. Implementa Dropzone con Lightbox.</p>
 <li>Cuarto sprint</li>
-Lluís creacion de usuario Admin, creacion de las funcionalidades CRUD del Admin, implementación del Slider. Ayuda al compañero de sistemas con la instalación de proyecto en sus maquinas virtuales, pulir Responsive de las views que hemos utilizado CSS porque no podiamos hacer el bootstrap adaptable, guia para el administrador en github, memoria del proyecto y investigación de mcamara para multilenguajes.
-Victor Navbar del usuario Admin, cambio definitivo de diseños de views, guia para un usuario normal en github, guia de instalacion, presentación en canvas, investigación para usar dropzone con videos.
+<p>Lluís creación de usuario Admin, creación de las funcionalidades CRUD del Admin, implementación del Slider. Ayuda al compañero de sistemas con la instalación de proyecto en sus maquinas virtuales, pulir Responsive de las views que hemos utilizado CSS porque no podíamos hacer el bootstrap adaptable, guía para el administrador en github, memoria del proyecto y investigación de mcamara para multilenguajes.</p>
+<p>Victor Navbar del usuario Admin, cambio definitivo de diseños de views, guía para un usuario normal en github, guía de instalación, presentación en canvas, investigación para usar dropzone con vídeos.</p>
 </ul></ol>
+<h2>7. Lineas de futuro</h2>
+Las líneas de futuro reales es continuar con el proyecto, con la incorporación de algún compañero mas. Queremos hacer de este proyecto un proyecto de amigos en el que desarrollar en el tiempo libre, para que llegue a ser una web 100% funcional. Nos gustaría investigar como usar el Dropzone con vídeos, conseguir el multilenguaje con el mcamara, una pasarela de pago, función de suscribirse, autocompletar en el buscador, un sistema de categorías y filtrado de ellos, y un chat con retransmisión de imagen en directo.
+<h2>8. Incidencias</h2>
+Incidencias la verdad es que hemos tenido unas cuantas, ya que lo que haciamos era nuevo para nosotros pocas cosas salían del tirón. La primera incidencia fue algo basico como el diseño, nos lo quisimos complicar mucho al principio, queriamos que tuviera un diseño muy diferente, nada de bootstrap todo picado a mano y luego vimos que por cuestion de tiempo iba a ser imposible.(Al final, hemos hecho cosas con CSS puro y otras con Bootstrap). Otra incidencia fue conseguir guardar la imagen con el nombre que queriamos en la carpeta que nosotros queriamos. (Se consiguio hacer, y lo mismo con videos, era algo indispensable). Otra incidencia fue implementar el dropzone, era algo de lo cual no teniamos la menor idea, mirando videos se consiguio, nos llevo mucho tiempo. (Se soluciono, luego se intento hacer lo mismo con videos pero no fue posible). Tambien surgio alguna incidencia al hacer el Like y Dislike con Ajax, pero se soluciono bastante rapida.
+<h2>9. Conclusión final</h2>
+<p>Lluis: Pienso de que al principio del Proyecto pecamos de no tener experiencia, y perdimos mucho tiempo con el diseño de pequeñas cosas. (No digo que no sea importante cuidar los pequeños detalles en una web, al reves, creo que es algo que se tiene que tener muy encuenta, pero teniamos que hacer muchas cosas de funcionalidad que no sabiamos como empezar ni como se tendria que hacer.) A nivel de conocimientos creo que me ha servido para mucho, he aprendido mucho de Laravel, pese a que ha habido momentos de comerme bastante la cabeza, aun sabiendo lo que habría tenido por delante, si tuviera que elegir el proyecto lo volveria a elegir de nuevo. Algo que tengo seguro, es que voy a seguir desarrollando el proyecto. Por otro lado me ha gustado mucho trabajar con una persona de Sistemas, no solo por lo que he aprendido, si no porque estoy convencido que en un futuro, vamos a tener que trabajar con personas de otras disciplinas.
+<p>Victor: Lo que se ha hecho ha sido nuevo para nosotros, me ha servido para aprender bastante y ha sido una experiencia enriquecedora, al trabajar con Sistemas hemos aprendido a trabajar en equipo y a solucionar problemas.</p>
