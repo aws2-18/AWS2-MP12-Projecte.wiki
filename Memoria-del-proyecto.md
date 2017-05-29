@@ -56,8 +56,8 @@ Y la nuestra que es utilizando Amazon Web Service.
 
 ![bbdd](https://cloud.githubusercontent.com/assets/19407187/26533602/8b804296-441b-11e7-9927-4a8680447276.PNG)
 Las relaciones las hemos hecho mediante un ORM que ofrece Laravel, que es Eloquent. (ORM = Object Relational Mapping).
-belongsTo(1-1)
-hasMany(1-N)
+<p>belongsTo(1-1)</p>
+<p>hasMany(1-N)</p>
 <h5>Tabla gallery</h5>
 
 ![galleryrelation](https://cloud.githubusercontent.com/assets/19407187/26533764/df8c6336-441d-11e7-819f-136f1f8f3269.PNG)
