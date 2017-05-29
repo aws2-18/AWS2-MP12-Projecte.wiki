@@ -46,3 +46,28 @@ Lo que nos ha aportado realizar este proyecto sin duda ha sido mejorar mucho nue
 </tr>
 </tbody>
 </table>
+<h2>3. Especificaciones iniciales</h2>
+<a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Documento-de-epecificaciones-AWS2-MP12">Clic aquí</a>
+<h2>4. Arquitectura del sistema</h2>
+Contamos con dos arquitecturas, una que es la del compañero de Sistemas que es la siguiente:
+![imagen1](https://cloud.githubusercontent.com/assets/19407187/26533570/e4746c5c-441a-11e7-9b71-67f23ee31915.png)
+Y la nuestra que es utilizando Amazon Web Service.
+<h2>5.  Diagrama de tablas de la base de datos </h2>
+![bbdd](https://cloud.githubusercontent.com/assets/19407187/26533602/8b804296-441b-11e7-9927-4a8680447276.PNG)
+Las relaciones las hemos hecho mediante un ORM que ofrece Laravel, que es Eloquent. (ORM = Object Relational Mapping).
+belongsTo(1-1)
+hasMany(1-N)
+<h5>Tabla gallery</h5>
+![galleryrelation](https://cloud.githubusercontent.com/assets/19407187/26533764/df8c6336-441d-11e7-819f-136f1f8f3269.PNG)
+
+<h5>Tabla Likes</h5>
+![likerelation](https://cloud.githubusercontent.com/assets/19407187/26533769/e53b47e8-441d-11e7-871e-7e1029d4a269.PNG)
+
+<h5>Tabla Videos</h5>
+![videosrelation](https://cloud.githubusercontent.com/assets/19407187/26533771/e7e28628-441d-11e7-9064-dc3d4a1013d4.PNG)
+
+<h5>Tabla Users</h5>
+![userrelations](https://cloud.githubusercontent.com/assets/19407187/26533770/e672db6c-441d-11e7-84f3-a15e39ec5dd2.PNG)
+
+<h5>Tabla images</h5>
+![imagerelation](https://cloud.githubusercontent.com/assets/19407187/26533768/e3632652-441d-11e7-869f-4e661eb4c7f9.PNG)
