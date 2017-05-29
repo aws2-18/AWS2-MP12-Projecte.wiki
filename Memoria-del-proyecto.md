@@ -14,7 +14,9 @@
 <li>Lineas de futuro</li>
 <li>Indicendias</li>
 </ol>
-<h2>1. Introducción</h1>
+<h2>Introducion</h2>
+Hemos realizado un portal multimedia en el cual el usuario puede subir videos, crear galerias y subir imagenes, visualizar videos, hacer like y dislike sobre ellos.
+El admin puede hacer CRUD sobre todo.
 <h3>¿Porque hemos elegido un portal multimedia?</h3>
 El motivo por el cual elegimos realizar un portal multimedia fue que eramos conscientes de que se quedaba lejos de los conocimientos que teníamos en el momento de decidirlo, lo veíamos como una buena idea pero realmente "no teníamos ni idea" de como se harían muchas cosas, era una manera de obligarnos a aprender, a buscar información y de toda la que hay extraer la que nos servia, una manera de trabajar que creemos que se parece a la de una empresa profesional.
 <h3>Que nos ha aportado realizar este proyecto</h3>
@@ -81,17 +83,17 @@ Las relaciones las hemos hecho mediante un ORM que ofrece Laravel, que es Eloque
 <h2>6. Sprints</h2>
 <ol>
 <ul><li>Primer sprint</li>
-<p>Lluís crea el proyecto de Laravel, crea las rutas básicas, hace la view de contacto, el registro y el login.</p>
-<p>Victor hace el product backlog, el navbar y el footer.</p>
+<p>Lluís: Crea el proyecto de Laravel, crea las rutas básicas, hace la view de contacto, el registro y el login.</p>
+<p>Victor: Hace el product backlog, el navbar y el footer.</p>
 <li>Segundo sprint</li>
-<p>Lluís hace el perfil del usuario, puede editar editar su información y puede subir imágenes y vídeos(nosotros decidimos en la carpeta que se guardan y con que nombre).</p>
-<p>Victor investigación de como guardar imágenes, etc.</p>
+<p>Lluís: Hace el perfil del usuario, puede editar editar su información y puede subir imágenes y vídeos(nosotros decidimos en la carpeta que se guardan y con que nombre).</p>
+<p>Victor: Investigación de como guardar imágenes, etc.</p>
 <li>Tercer sprint</li>
-<p>Lluís hace el like y dislike. Mostrar imágenes(las de usuario) y view que muestran todos los vídeos.</p>
-<p>Victor hace el diseño de la view de cada vídeo. Hace que el usuario pueda hacer una galería con fotos. Implementa Dropzone con Lightbox.</p>
+<p>Lluís: Hace el like y dislike. Mostrar imágenes(las de usuario) y view que muestran todos los vídeos.</p>
+<p>Victor: Hace el diseño de la view de cada vídeo. Hace que el usuario pueda hacer una galería con fotos. Implementa Dropzone con Lightbox.</p>
 <li>Cuarto sprint</li>
-<p>Lluís creación de usuario Admin, creación de las funcionalidades CRUD del Admin, implementación del Slider. Ayuda al compañero de sistemas con la instalación de proyecto en sus maquinas virtuales, pulir Responsive de las views que hemos utilizado CSS porque no podíamos hacer el bootstrap adaptable, guía para el administrador en github, memoria del proyecto y investigación de mcamara para multilenguajes.</p>
-<p>Victor Navbar del usuario Admin, cambio definitivo de diseños de views, guía para un usuario normal en github, guía de instalación, presentación en canvas, investigación para usar dropzone con vídeos.</p>
+<p>Lluís: Creación de usuario Admin, creación de las funcionalidades CRUD del Admin, implementación del Slider. Ayuda al compañero de sistemas con la instalación de proyecto en sus maquinas virtuales, pulir Responsive de las views que hemos utilizado CSS porque no podíamos hacer el bootstrap adaptable, guía para el administrador en github, memoria del proyecto y investigación de mcamara para multilenguajes.</p>
+<p>Victor: Navbar del usuario Admin, cambio definitivo de diseños de views, guía para un usuario normal en github, guía de instalación, presentación en canvas, investigación para usar dropzone con vídeos.</p>
 </ul></ol>
 <h2>7. Lineas de futuro</h2>
 Las líneas de futuro reales es continuar con el proyecto, con la incorporación de algún compañero mas. Queremos hacer de este proyecto un proyecto de amigos en el que desarrollar en el tiempo libre, para que llegue a ser una web 100% funcional. Nos gustaría investigar como usar el Dropzone con vídeos, conseguir el multilenguaje con el mcamara, una pasarela de pago, función de suscribirse, auto completar en el buscador, un sistema de categorías y filtrado de ellos, y un chat con retransmisión de imagen en directo.
