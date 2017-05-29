@@ -58,16 +58,21 @@ Las relaciones las hemos hecho mediante un ORM que ofrece Laravel, que es Eloque
 belongsTo(1-1)
 hasMany(1-N)
 <h5>Tabla gallery</h5>
+
 ![galleryrelation](https://cloud.githubusercontent.com/assets/19407187/26533764/df8c6336-441d-11e7-819f-136f1f8f3269.PNG)
 
 <h5>Tabla Likes</h5>
+
 ![likerelation](https://cloud.githubusercontent.com/assets/19407187/26533769/e53b47e8-441d-11e7-871e-7e1029d4a269.PNG)
 
 <h5>Tabla Videos</h5>
+
 ![videosrelation](https://cloud.githubusercontent.com/assets/19407187/26533771/e7e28628-441d-11e7-9064-dc3d4a1013d4.PNG)
 
 <h5>Tabla Users</h5>
+
 ![userrelations](https://cloud.githubusercontent.com/assets/19407187/26533770/e672db6c-441d-11e7-84f3-a15e39ec5dd2.PNG)
 
 <h5>Tabla images</h5>
+
 ![imagerelation](https://cloud.githubusercontent.com/assets/19407187/26533768/e3632652-441d-11e7-869f-4e661eb4c7f9.PNG)
