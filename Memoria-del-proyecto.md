@@ -77,3 +77,10 @@ hasMany(1-N)
 <h5>Tabla images</h5>
 
 ![imagerelation](https://cloud.githubusercontent.com/assets/19407187/26533768/e3632652-441d-11e7-869f-4e661eb4c7f9.PNG)
+
+<h2>Sprints</h2>
+<ol>
+<ul><li>Primer sprint</li>
+<li>Segundo sprint</li>
+<li>Tercer sprint</li>
+<li>Cuarto sprint</li></ul></ol>
