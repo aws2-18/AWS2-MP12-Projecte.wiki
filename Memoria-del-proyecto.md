@@ -1,7 +1,7 @@
 <h2>Índice</h2>
 <ol>
 <li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#introducci%C3%B3n">Introducción</a>
-<ul><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#porque-hemos-elegido-un-portal-multimedia">¿Porque hemos elegido un portal multimedia?</a></ul></li>
+<ul><li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#porque-hemos-elegido-un-portal-multimedia">¿Porque hemos elegido un portal multimedia?</a></ul></li>
 <li>a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#2-tecnolog%C3%ADas-utilizadas">Tecnología utilizada</a></li>
 <li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#3-especificaciones-iniciales">Especificaciones iniciales</a></li>
 <li><a href="https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#4-arquitectura-del-sistema">Arquitectura del sistema</a></li>
