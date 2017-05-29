@@ -1,6 +1,7 @@
 <h2>Índice</h2>
 <ol>
 <li>[Introducción](https://github.com/aws2-18/AWS2-MP12-Projecte/wiki/Memoria-del-proyecto#introducion)
+
 <ul><li>¿Porque hemos elegido un portal multimedia?</li></ul></li>
 <li>Tecnología utilizada</li>
 <li>Especificaciones iniciales</li>
