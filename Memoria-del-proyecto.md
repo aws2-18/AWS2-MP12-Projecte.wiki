@@ -81,6 +81,14 @@ hasMany(1-N)
 <h2>Sprints</h2>
 <ol>
 <ul><li>Primer sprint</li>
+Lluís crea el proyecto de Laravel, crea las rutas basicas, hace la view de contacto, el registro y el login.
+Victor hace el product backlog, el navbar y el footer.
 <li>Segundo sprint</li>
+Lluis hace el perfil del usuario, puede editar editar su información y puede subir imagenes y videos.
 <li>Tercer sprint</li>
-<li>Cuarto sprint</li></ul></ol>
+Lluis hace el like y dislike. Imagenes y videos se muestran.
+Victor hace el diseño de la view de cada video. Hace que el usuario pueda hacer una galeria con fotos. 
+<li>Cuarto sprint</li>
+Lluís creacion de usuario Admin, creacion de las funcionalidades CRUD del Admin, implementación del Slider. Ayuda al compañero de sistemas con la instalación de proyecto en sus maquinas virtuales, pulir Responsive de las views que hemos utilizado CSS, porque no podiamos hacer el bootstrap adaptable.
+Victor Navbar del usuario Admin, centrar informacion.
+</ul></ol>
